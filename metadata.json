@@ -1,0 +1,6 @@
+{
+  "name": "Highland Wanderer 3D",
+  "description": "ตัวละคร 3D แบบสมจริงพร้อมฉากหุบเขาและซากโบราณสถานให้เดินสำรวจ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
